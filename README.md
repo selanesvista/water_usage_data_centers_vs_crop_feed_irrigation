@@ -1,8 +1,9 @@
 # Water Usage Comparison, 2023
 
 ![Unit chart of consumptive water usage by data centers & irrigation for animal agriculture feed crops, 2023](water_analysis.png)
+![Stacked bar chart of consumptive water usage by data centers & irrigation for animal agriculture feed crops, 2023](water_analysis_stacked_bar.png)
 
-A waffle (unit) chart comparing consumptive water usage for data centers and for feed crop irrigation, built with Python using data from the U.S. Department of Agriculture’s National Agricultural Statistics Service (NASS), Lawrence Berkeley National Laboratory, and USGS. 
+A waffle (unit) and stacked bar chart comparing consumptive water usage for data centers and for feed crop irrigation, built with Python using data from the U.S. Department of Agriculture’s National Agricultural Statistics Service (NASS), Lawrence Berkeley National Laboratory, and USGS. 
 
 Feed crop irrigation uses about 24 to 34 times as much water as data centers. 
 
@@ -64,4 +65,5 @@ Checked the LBNL values against the report pages.
 
 - `water_usage_comparison.ipynb`: the notebook
 - `water_analysis.png`: unit chart
+- `water_analysis_stacked_bar.png`: stacked bar chart
 - `water_usage_comparison_sources.pdf`:  sources used for analysis 
